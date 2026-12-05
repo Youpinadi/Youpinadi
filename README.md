@@ -15,7 +15,11 @@
 - Management/recruitment/training of a team of 13 developers
 - Worked on the next dailymotion internal SDK (ES6) + added a simple relay implementation
 - Introduced React in Dailymotion (created an universal POC), and pushed the company to switch
-- Worked on the general release workflow and helped build our release system (we ship code to production several times a day)Dailymotion release dashboard
+- <details><summary>Worked on the general release workflow and helped build our release system (we ship code to production several times a day)</summary>
+
+  ![Dailymotion release dashboard](https://youpinadi.github.io/images/release.png)
+  </details>
+
 - <details><summary>Added the GateKeeper concept (live feature flag management interface) to Dailymotion. The GateKeeper is called hundreds of millions of times per day.</summary>
 
   ![Dailymotion Gatekeeper](http://youpinadi.github.io/images/gatekeeper.png)
@@ -93,6 +97,24 @@
     ![React Image Responsive component](https://i.ibb.co/CQr5Zbs/Image-2020-07-04-at-10-02-39-PM.png)
       </details>
 
+  - <details>
+      <summary><a href="https://youpinadi.github.io/piano/">Fluid Piano</a>, piano with fluid simulation</summary>
+
+    ![Fluid Piano](https://youpinadi.github.io/images/piano.jpg)
+      </details>
+
+  - <details>
+      <summary><a href="https://youpinadi.github.io/drum-beats/">Drum Beats</a>, drum sequencer with notation</summary>
+
+    ![Drum Beats](https://youpinadi.github.io/images/drum_beats.jpg)
+      </details>
+
+  - <details>
+      <summary><a href="https://youpinadi.github.io/tendesignprinciples/">Ten principles for good design</a> (Dieter Rams)</summary>
+
+    ![Ten principles for good design](https://youpinadi.github.io/images/tendesignprinciples.jpg)
+      </details>
+
   - [My github open source projects](https://github.com/Youpinadi)
   - Books (Asimov, Pratchett, Steinbeck, Zelazny, Yourcenar, Camus)
-  - Music (i try to play guitar)
+  - Music (i try to play guitar and drums)
